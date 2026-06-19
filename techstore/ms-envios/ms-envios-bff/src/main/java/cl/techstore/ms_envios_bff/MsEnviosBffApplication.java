@@ -1,0 +1,15 @@
+package cl.techstore.ms_envios_bff;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.cloud.openfeign.EnableFeignClients;
+
+@EnableFeignClients
+@SpringBootApplication
+public class MsEnviosBffApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(MsEnviosBffApplication.class, args);
+	}
+
+}

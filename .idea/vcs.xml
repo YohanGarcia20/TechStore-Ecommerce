@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/techstore/ms-envios" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/techstore/ms-envios/ms-envios-db" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/techstore/ms-pagos/ms-pagos-db" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/techstore/ms-pedidos/ms-pedidos-db" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/techstore/ms-productos/ms-productos-db" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/techstore/ms-usuarios" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/techstore/ms-usuarios/ms-usuarios-db" vcs="Git" />
+  </component>
+</project>
