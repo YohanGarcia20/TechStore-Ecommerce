@@ -55,5 +55,43 @@ Actualizar envío
 Eliminar envío
 Validación de dirección obligatoria
 
-Pasos para Ejecutar el Proyecto:
-1. Clonar el repositorio: 
+Pasos para Ejecutar el Proyecto
+1. Clonar el repositorio: https://github.com/YohanGarcia20/TechStore-Ecommerce.git
+
+2. Crear las bases de datos
+Ejecutar el script SQL incluido en: techstore.sql
+
+3. Configurar conexión a MySQL
+Verificar en cada microservicio DB el archivo: application.properties
+Configurando:
+spring.datasource.url=jdbc:mysql://localhost:3306/nombre_bd
+spring.datasource.username=root
+spring.datasource.password=tu_password
+
+4. Levantar los microservicios DB
+Iniciar:
+ms-usuarios-db
+ms-productos-db
+ms-pedidos-db
+ms-pagos-db
+ms-envios-db
+
+5. Levantar los microservicios BS
+Iniciar:
+ms-usuarios-bs
+ms-productos-bs
+ms-pedidos-bs
+ms-pagos-bs
+ms-envios-bs
+
+6. Levantar los microservicios BFF
+Iniciar:
+ms-usuarios-bff
+ms-productos-bff
+ms-pedidos-bff
+ms-pagos-bff
+ms-envios-bff
+
+7. Probar los endpoints
+Ejemplo: GET http://localhost:8080/api/usuarios
+
