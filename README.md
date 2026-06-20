@@ -1,0 +1,59 @@
+TechStore E-Commerce
+Descripción del Proyecto:
+
+TechStore E-Commerce es una plataforma de comercio electrónico desarrollada bajo una arquitectura de microservicios utilizando Spring Boot. 
+El sistema permite gestionar usuarios, productos, pedidos, pagos y envíos mediante servicios independientes organizados en tres capas:
+
+BFF (Backend For Frontend): Exposición de APIs al cliente.
+BS (Business Service): Implementación de reglas y lógica de negocio.
+DB (Data Service): Persistencia y acceso a datos mediante Spring Data JPA.
+
+La solución fue desarrollada como parte de la Evaluación Parcial 2, aplicando principios de arquitectura distribuida, 
+separación de responsabilidades y comunicación entre microservicios utilizando OpenFeign.
+
+Integrantes:
+Yohan Garcia 
+Benjamin Canales
+
+Funcionalidades Implementadas:
+
+Usuarios:
+Crear usuario
+Consultar usuarios
+Buscar usuario por ID
+Actualizar usuario
+Eliminar usuario
+
+Productos:
+Crear producto
+Consultar productos
+Buscar producto por ID
+Actualizar producto
+Eliminar producto
+
+Pedidos:
+Crear pedido
+Consultar pedidos
+Buscar pedido por ID
+Actualizar pedido
+Eliminar pedido
+Validación de total mayor a cero
+
+Pagos:
+Registrar pago
+Consultar pagos
+Buscar pago por ID
+Actualizar pago
+Eliminar pago
+Validación de monto mayor a cero
+
+Envíos:
+Registrar envío
+Consultar envíos
+Buscar envío por ID
+Actualizar envío
+Eliminar envío
+Validación de dirección obligatoria
+
+Pasos para Ejecutar el Proyecto:
+1. Clonar el repositorio: 
